@@ -50,6 +50,12 @@ The Library Management System (LMS) is a web-based application designed to autom
 
 ## Screenshots
 <img width="2879" height="1455" alt="image" src="https://github.com/user-attachments/assets/e847a061-0baf-4d2d-be1e-ac82c1652c28" />
+<img width="2879" height="1488" alt="image" src="https://github.com/user-attachments/assets/49d40e96-47ff-471d-ade4-c560a0468710" />
+<img width="2879" height="1472" alt="image" src="https://github.com/user-attachments/assets/cf66f82e-3479-4016-acaf-167a933c50e2" /> 
+<img width="2879" height="1465" alt="image" src="https://github.com/user-attachments/assets/d64b6a3c-e9ee-4f22-84ed-a352f7a65b49" />
+<img width="2864" height="1546" alt="image" src="https://github.com/user-attachments/assets/d7e47520-02cf-46c7-9e84-caa5349896aa" />
+
+
 
 
 
