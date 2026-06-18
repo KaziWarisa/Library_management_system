@@ -49,8 +49,9 @@ The Library Management System (LMS) is a web-based application designed to autom
 * Inter-branch book transfers
 
 ## Screenshots
+<img width="2879" height="1455" alt="image" src="https://github.com/user-attachments/assets/e847a061-0baf-4d2d-be1e-ac82c1652c28" />
 
-(Add project screenshots here)
+
 
 ## Installation
 
